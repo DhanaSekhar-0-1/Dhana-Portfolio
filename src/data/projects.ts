@@ -42,7 +42,7 @@ export const projects = [
   },
   {
     title: "BookLeaf lead automation",
-    repo: "AI_Automation",
+    repo: "bookleaf-ai",
     category: "AI automation",
     summary:
       "Answer common publishing questions, qualify leads and send complex requests to a human.",
